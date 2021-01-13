@@ -17,4 +17,4 @@ Cache
 * * * * Cache Hit - Record found in the cache
 * * * * cache Miss - Record not found in the cache
 * * * * System of record - collection of records in the cache
-* * Redis
+* * Redis - Remote Dictionary server
