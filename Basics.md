@@ -18,3 +18,6 @@ Cache
 * * * * cache Miss - Record not found in the cache
 * * * * System of record - collection of records in the cache
 * * Redis - Remote Dictionary server
+* * * In memory Database 
+* * * Key - value 
+* * * Built in replication,LRU(Least Recently used) eviction,transactions,disk-level persistence
