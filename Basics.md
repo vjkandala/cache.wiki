@@ -15,9 +15,11 @@ Cache
 * * *  Used in Hibernate 2nd level cache
 * * * Key Terms : 
 * * * * Cache Hit - Record found in the cache
+
 * * * * cache Miss - Record not found in the cache
 * * * * System of record - collection of records in the cache
 * * Redis - Remote Dictionary server
 * * * In memory Database 
 * * * Key - value 
 * * * Built in replication,LRU(Least Recently used) eviction,transactions,disk-level persistence
+* * * It can be used as database,cache and Message Broker
