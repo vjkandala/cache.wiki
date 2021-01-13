@@ -13,4 +13,8 @@ Cache
 * * EH Cache
 * * * Java's Most widely used cache system
 * * *  Used in Hibernate 2nd level cache
+* * * Key Terms : 
+* * * * Cache Hit
+* * * * cache Miss
+* * * * System of record
 * * Redis
