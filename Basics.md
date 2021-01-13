@@ -11,4 +11,6 @@ Cache
 * Different Implementation of Cache Providers : 
 * * JDK COncurrentHashMap based Cache
 * * EH Cache
+* * * Java's Most widely used cache system
+* * *  Used in Hibernate 2nd level cache
 * * Redis
