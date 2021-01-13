@@ -7,3 +7,8 @@ Cache
 * * Cache Manager and CacheResolver
 * * @CachePut(cacheName="Contrats",keys="#contract.id") - Update the cache
 * * @CacheEvict(cacheName="contracts",AllEntries= true) - Remove all 
+
+* Different Implementation of Cache Providers : 
+* * JDK COncurrentHashMap based Cache
+* * EH Cache
+* * Redis
